@@ -1,0 +1,20 @@
+{
+  "drugvoice": {
+    "versionCode": 15,
+    "versionName": "1.9.5",
+    "url": "https://github.com/gorden9644/drugvoice/releases/download/v1.9.5/DrugVoice.apk",
+    "fallback": "https://192.168.1.189:8790/app.apk",
+    "sha256": "8ae5ecce9a92eb6b069b8d46b6a22e17f97283eeb646bebea967316e2fc17090",
+    "size": 67394006,
+    "notes": "кнопка «Обновить» в шапке чата (как в OpenCode), обновление внутри приложения по SHA-256"
+  },
+  "baton": {
+    "versionCode": 8,
+    "versionName": "1.1.6",
+    "url": "https://github.com/gorden9644/drugvoice/releases/download/baton-v1.1.6/Baton.apk",
+    "fallback": "https://192.168.1.189:8790/baton.apk",
+    "sha256": "b4e2290fe9cf4683c8f0cdcd596610a529e143c49d65fe0a2b11a215af7d2b12",
+    "size": 67426694,
+    "notes": "кнопка «Обновить» в шапке (как в OpenCode), обновление внутри приложения по SHA-256"
+  }
+}
