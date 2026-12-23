@@ -1,19 +1,19 @@
 {
   "drugvoice": {
-    "versionCode": 15,
-    "versionName": "1.9.5",
-    "url": "https://github.com/gorden9644/drugvoice-updates/releases/download/v1.9.5/DrugVoice.apk",
+    "versionCode": 16,
+    "versionName": "1.9.6",
+    "url": "https://github.com/gorden9644/drugvoice-updates/releases/download/v1.9.6/DrugVoice.apk",
     "fallback": "https://192.168.1.189:8790/app.apk",
-    "sha256": "381fff9f191f4c44e9af51af064ccb0527bcf4ec317f55c11950e0b1ecc3025d",
+    "sha256": "8ed71de596019b5ca6a118c9a9423d1e3f492f35c801b37eecee175dc5d3293b",
     "size": 67394006,
-    "notes": "кнопка «Обновить» в шапке чата (как в OpenCode), обновление внутри приложения по SHA-256"
+    "notes": "Голос Друга отвечает по громкой связи (динамик телефона), а не в ухо. В настройках можно выбрать выход: громкая связь, наушники (если подключены), или разговорный динамик у уха."
   },
   "baton": {
-    "versionCode": 18,
-    "versionName": "1.6.0",
-    "url": "https://github.com/gorden9644/drugvoice-updates/releases/download/baton-v1.6.0/Baton.apk",
-    "sha256": "35d03df81c82cb184a62fedac25b5f483da8ade729a5851c5fb3c4eb9342ed67",
+    "versionCode": 19,
+    "versionName": "1.6.1",
+    "url": "https://github.com/gorden9644/drugvoice-updates/releases/download/baton-v1.6.1/Baton.apk",
+    "sha256": "c7fac4e1968493bff61b663bae9618c4243121b0cc02ef8f4b0a8d4f134d5520",
     "size": 67459609,
-    "notes": "Оверлей после push-to-talk плавно уезжает вниз с анимацией. Один тап по микрофону — непрерывный разговор как у Друга (просто говори, слушает и отвечает), зажатие — push-to-talk с автозакрытием. Вернул быстрый тумблер озвучки текста в шапке (динамик) и синхронизировал с настройками. Шестерёнка настроек теперь настоящая. Интерфейс Друга обновлён под тот же стиль (шестерёнка слева, динамик, кнопка + для текстовых файлов)"
+    "notes": "Голос отвечает по громкой связи (динамик телефона), а не в ухо. В настройках можно выбрать выход: громкая связь, наушники (если подключены), или разговорный динамик у уха. Исправлена маршрутизация звука во время разговора."
   }
 }
