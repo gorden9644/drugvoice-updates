@@ -9,12 +9,12 @@
     "notes": "кнопка «Обновить» в шапке чата (как в OpenCode), обновление внутри приложения по SHA-256"
   },
   "baton": {
-    "versionCode": 8,
-    "versionName": "1.1.6",
-    "url": "https://github.com/gorden9644/drugvoice-updates/releases/download/baton-v1.1.6/Baton.apk",
+    "versionCode": 9,
+    "versionName": "1.1.7",
+    "url": "https://github.com/gorden9644/drugvoice-updates/releases/download/baton-v1.1.7/Baton.apk",
     "fallback": "https://192.168.1.189:8790/baton.apk",
-    "sha256": "6fb87500852a41157f98b3a17b5afc2f8bc3f3112c30de2fba0546b13f847688",
-    "size": 67426694,
-    "notes": "кнопка «Обновить» в шапке (как в OpenCode), обновление внутри приложения по SHA-256"
+    "sha256": "453bb7f5cd037c22e29ebfabd6990796b9746f3289cdbfa5be61f419f0b8024d",
+    "size": 67443225,
+    "notes": "голос Gemini Live через прокси на ПК (wss /baton-ws) + прямой запас, доверие локальному CA, ключ Gemini подтягивается с ПК, диагностика baton.log → server.log"
   }
 }
