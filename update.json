@@ -1,19 +1,19 @@
 {
   "drugvoice": {
-    "versionCode": 16,
-    "versionName": "1.9.6",
-    "url": "https://github.com/gorden9644/drugvoice-updates/releases/download/v1.9.6/DrugVoice.apk",
+    "versionCode": 17,
+    "versionName": "1.9.7",
+    "url": "https://github.com/gorden9644/drugvoice-updates/releases/download/v1.9.7/DrugVoice.apk",
     "fallback": "https://192.168.1.189:8790/app.apk",
-    "sha256": "8ed71de596019b5ca6a118c9a9423d1e3f492f35c801b37eecee175dc5d3293b",
+    "sha256": "60c30d2c7b00b95ae0091af2adcfe2b79fcaf94ed1fa4141f05833818f847d3f",
     "size": 67394006,
-    "notes": "Голос Друга отвечает по громкой связи (динамик телефона), а не в ухо. В настройках можно выбрать выход: громкая связь, наушники (если подключены), или разговорный динамик у уха."
+    "notes": "Выбор вывода звука теперь в самом верху настроек — отдельный раздел «ЗВУК — ЧЕРЕЗ ЧТО ОТВЕЧАТЬ»: громкая связь (динамик телефона), наушники (если подключены, иначе громкая) или разговорный динамик у уха. Настройки открываются и из оверлея."
   },
   "baton": {
-    "versionCode": 19,
-    "versionName": "1.6.1",
-    "url": "https://github.com/gorden9644/drugvoice-updates/releases/download/baton-v1.6.1/Baton.apk",
-    "sha256": "c7fac4e1968493bff61b663bae9618c4243121b0cc02ef8f4b0a8d4f134d5520",
+    "versionCode": 20,
+    "versionName": "1.6.2",
+    "url": "https://github.com/gorden9644/drugvoice-updates/releases/download/baton-v1.6.2/Baton.apk",
+    "sha256": "04d7f3a9d86960fadd854d410acbe53dfc9c4406d8cb9821de2ec9e37bd495de",
     "size": 67459609,
-    "notes": "Голос отвечает по громкой связи (динамик телефона), а не в ухо. В настройках можно выбрать выход: громкая связь, наушники (если подключены), или разговорный динамик у уха. Исправлена маршрутизация звука во время разговора."
+    "notes": "Выбор вывода звука теперь в самом верху настроек — отдельный раздел «ЗВУК — ЧЕРЕЗ ЧТО ОТВЕЧАТЬ»: громкая связь (динамик телефона), наушники (если подключены, иначе громкая) или разговорный динамик у уха. Исправлено открытие настроек из оверлея."
   }
 }
