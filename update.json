@@ -9,11 +9,11 @@
     "notes": "кнопка «Обновить» в шапке чата (как в OpenCode), обновление внутри приложения по SHA-256"
   },
   "baton": {
-    "versionCode": 16,
-    "versionName": "1.4.1",
-    "url": "https://github.com/gorden9644/drugvoice-updates/releases/download/baton-v1.4.1/Baton.apk",
-    "sha256": "48d519ac0ad77cd5a186e186fbfce7f7d413807d0f5a17ea1809f790fad4a9e7",
+    "versionCode": 17,
+    "versionName": "1.5.0",
+    "url": "https://github.com/gorden9644/drugvoice-updates/releases/download/baton-v1.5.0/Baton.apk",
+    "sha256": "0de21b200477ce1c5b72c24f93627e1cdf57d63f2c659bf76a879ce475df25ba",
     "size": 67459609,
-    "notes": "Исправлен AssistActivity: раньше класс не попадал в classes.dex (сборка компилировала фиксированный список файлов), из-за чего вызов помощника падал с ClassNotFoundException. Теперь собираются все исходники, AssistActivity и его Bridge внутри APK; помощник открывается поверх любого приложения без запуска приложения"
+    "notes": "Интерфейс приложения снова как у Друга (родной шар, «Чем помочь?», пузыри, белая кнопка микрофона), оставлена только кнопка «+» для файлов. Помощник теперь запускается в отдельной задаче (taskAffinity) — при вызове поверх открытого приложения открывается только голосовой оверлей снизу с шаром и кнопками +/чат/×, приложение Батон не всплывает"
   }
 }
