@@ -9,11 +9,11 @@
     "notes": "кнопка «Обновить» в шапке чата (как в OpenCode), обновление внутри приложения по SHA-256"
   },
   "baton": {
-    "versionCode": 10,
-    "versionName": "1.1.8",
-    "url": "https://github.com/gorden9644/drugvoice-updates/releases/download/baton-v1.1.8/Baton.apk",
-    "sha256": "83ff13ee19eec9a5ce4b1bc13a4b1dfba8313b65fc262ba7329dc1e3d73b8ae1",
+    "versionCode": 11,
+    "versionName": "1.1.9",
+    "url": "https://github.com/gorden9644/drugvoice-updates/releases/download/baton-v1.1.9/Baton.apk",
+    "sha256": "3c264e8068b5cc5bb7ccf11be010a4030095fa7e2bec5dce4826a9cf503dcac2",
     "size": 67443225,
-    "notes": "Батон без ПК: голос Gemini Live напрямую в Google, озвучка Gemini TTS цепочкой моделей (3.1/3.8, квоты не выгорают за 10 фраз), системный TTS только в крайнем случае; убраны relay с ПК, ключ с ПК и отправка логов на ПК"
+    "notes": "Озвучка текстовых ответов: один тумблер (кнопка в шапке и настройки синхронизированы), потоковое воспроизведение Gemini TTS (без тихих отказов), повтор при ошибке плеера, статус ключа и кнопка «Вставить ключ из буфера», проверка голоса Gemini и локальный лог диагностики в настройках"
   }
 }
