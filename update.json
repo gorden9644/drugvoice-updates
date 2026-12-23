@@ -9,11 +9,11 @@
     "notes": "кнопка «Обновить» в шапке чата (как в OpenCode), обновление внутри приложения по SHA-256"
   },
   "baton": {
-    "versionCode": 15,
-    "versionName": "1.4.0",
-    "url": "https://github.com/gorden9644/drugvoice-updates/releases/download/baton-v1.4.0/Baton.apk",
-    "sha256": "df746289049566463ea3eae27a93d6cd97120ce737630356af7be1b00f1a7bd2",
+    "versionCode": 16,
+    "versionName": "1.4.1",
+    "url": "https://github.com/gorden9644/drugvoice-updates/releases/download/baton-v1.4.1/Baton.apk",
+    "sha256": "48d519ac0ad77cd5a186e186fbfce7f7d413807d0f5a17ea1809f790fad4a9e7",
     "size": 67459609,
-    "notes": "Голосовой режим как у ChatGPT: по зажатию микрофона всплывает поверх экрана шар с анимацией и кнопками — слева плюс (файлы) и рядом чат, справа закрыть. Работает поверх любого приложения: открытое приложение и экран остаются, Батон не открывается на весь экран; ответы голосом и в чате"
+    "notes": "Исправлен AssistActivity: раньше класс не попадал в classes.dex (сборка компилировала фиксированный список файлов), из-за чего вызов помощника падал с ClassNotFoundException. Теперь собираются все исходники, AssistActivity и его Bridge внутри APK; помощник открывается поверх любого приложения без запуска приложения"
   }
 }
